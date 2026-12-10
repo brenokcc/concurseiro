@@ -1,0 +1,46 @@
+[
+  {
+    "pergunta": "Assinale a alternativa em que o emprego do sinal indicativo de crase está CORRETO.",
+    "respostas": {
+      "a": "Entreguei o documento à diretora.",
+      "b": "Começou à chover pela manhã.",
+      "c": "Os alunos foram à pé para a escola.",
+      "d": "O funcionário estava disposto à colaborar.",
+      "e": "Estamos dispostos à resolver o problema."
+    },
+    "gabarito": "a"
+  },
+  {
+    "pergunta": "Assinale a alternativa em que NÃO deve ocorrer o emprego do sinal indicativo de crase.",
+    "respostas": {
+      "a": "Fui à biblioteca ontem.",
+      "b": "Refiro-me àquela situação.",
+      "c": "O evento começará às oito horas.",
+      "d": "O servidor começou à trabalhar cedo.",
+      "e": "Chegamos à cidade durante a noite."
+    },
+    "gabarito": "d"
+  },
+  {
+    "pergunta": "Complete corretamente a frase: 'O candidato entregou os documentos ___ secretária e retornou ___ sala de espera.'",
+    "respostas": {
+      "a": "a – a",
+      "b": "à – à",
+      "c": "à – a",
+      "d": "a – à",
+      "e": "há – à"
+    },
+    "gabarito": "b"
+  },
+  {
+    "pergunta": "Assinale a alternativa em que o uso da crase está INCORRETO.",
+    "respostas": {
+      "a": "O relatório foi encaminhado à coordenação.",
+      "b": "A reunião ocorrerá às 14 horas.",
+      "c": "O servidor fez referência à legislação vigente.",
+      "d": "A empresa começou à desenvolver um novo sistema.",
+      "e": "O atendimento será realizado à tarde."
+    },
+    "gabarito": "d"
+  }
+]
