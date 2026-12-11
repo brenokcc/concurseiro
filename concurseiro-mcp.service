@@ -1,19 +1,6 @@
-# Install:
-#   sudo ln -sfn concurseiro-mcp.service /etc/systemd/system/
-#   sudo systemctl daemon-reload
-
-[Unit]
-Description=Concurseiro MCP
-
 [Service]
-Type=exec
 User=root
-Group=root
 WorkingDirectory=/opt/concurseiro
-Environment="PYTHONUNBUFFERED=1"
-Environment="FASTCPC_ENV=production"
-EnvironmentFile=-/etc/concurseiro/.env
-ExecStart=/opt/concurseiro/.venv/bin/fastmcp run server.py --reload --transport http --path "/{user}" --port 8001
-
-[Install]
-WantedBy=multi-user.target
+ExecStart=/opt/concurseiro/.venv/bin/fastmcp run server.py --transport http --path "/{user}" --port 8001
+StandardOutput=append:/opt/concurseiro/mcp.log
+StandardError=append:/opt/concurseiro/mcp.log

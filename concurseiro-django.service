@@ -1,26 +1,6 @@
-# Install:
-#   sudo ln -sfn concurseiro-django.service /etc/systemd/system/
-#   sudo systemctl daemon-reload
-
-[Unit]
-Description=Concurseiro Django
-
 [Service]
-Type=exec
-User=concurseiro
-Group=concurseiro
+User=root
 WorkingDirectory=/opt/concurseiro
-Environment="PYTHONUNBUFFERED=1"
-EnvironmentFile=-/etc/concurseiro/.env
-ExecStart=.venv/bin/gunicorn --bind 127.0.0.1:8002 concurseiro.wsgi:application
-Restart=on-failure
-RestartSec=5
-TimeoutStopSec=30
-KillMode=mixed
-PrivateTmp=true
-NoNewPrivileges=true
-ProtectSystem=full
-ProtectHome=true
-
-[Install]
-WantedBy=multi-user.target
+ExecStart=/opt/concurseiro/.venv/bin/gunicorn --bind 127.0.0.1:8002 concurseiro.wsgi:application
+StandardOutput=append:/opt/concurseiro/django.log
+StandardError=append:/opt/concurseiro/django.log
