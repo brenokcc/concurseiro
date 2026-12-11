@@ -13,7 +13,7 @@ WorkingDirectory=/opt/concurseiro
 Environment="PYTHONUNBUFFERED=1"
 Environment="FASTCPC_ENV=production"
 EnvironmentFile=-/etc/concurseiro/.env
-ExecStart=/opt/concurseiro/.venv/bin/fastmcp run server.py --reload --transport http --path "/{user}"
+ExecStart=/opt/concurseiro/.venv/bin/fastmcp run server.py --reload --transport http --path "/{user}" --port 8001
 
 [Install]
 WantedBy=multi-user.target
