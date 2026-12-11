@@ -3,23 +3,16 @@
 #   sudo systemctl daemon-reload
 
 [Unit]
-Description=Concurseiro MCP
+Description=Concurseiro Django
 
 [Service]
 Type=exec
 User=concurseiro
 Group=concurseiro
-WorkingDirectory=/opt/concurseiro/fastcpc
+WorkingDirectory=/opt/concurseiro
 Environment="PYTHONUNBUFFERED=1"
-Environment="FASTCPC_ENV=production"
-EnvironmentFile=-/etc/concurseiro/fastcpc.env
-ExecStart=/opt/concurseiro/.venv/bin/uvicorn \
-    main:app \
-    --host 127.0.0.1 \
-    --port 8001 \
-    --workers 2 \
-    --proxy-headers \
-    --forwarded-allow-ips 127.0.0.1
+EnvironmentFile=-/etc/concurseiro/.env
+ExecStart=.venv/bin/gunicorn --bind 127.0.0.1:8002 concurseiro.wsgi:application
 Restart=on-failure
 RestartSec=5
 TimeoutStopSec=30
