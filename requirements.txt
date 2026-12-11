@@ -2,3 +2,4 @@ fastmcp
 openai
 Django
 gunicorn
+whitenoise

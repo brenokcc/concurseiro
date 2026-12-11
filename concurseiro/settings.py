@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "django-insecure-o*%+99u6q0fx_dh7b1++^@=oe!&op2acmvxrw65g6ms^y75tr2"
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = not os.path.exists('/opt/concurseiro')
+DEBUG = False and not os.path.exists('/opt/concurseiro')
 
 ALLOWED_HOSTS = ["localhost", "concurseiro-admin.aplicativo.click"]
 
@@ -37,11 +37,13 @@ INSTALLED_APPS = [
     "django.contrib.contenttypes",
     "django.contrib.sessions",
     "django.contrib.messages",
+    "whitenoise.runserver_nostatic",
     "django.contrib.staticfiles",
 ]
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
@@ -51,6 +53,8 @@ MIDDLEWARE = [
 ]
 
 ROOT_URLCONF = "concurseiro.urls"
+
+STATIC_ROOT =  BASE_DIR / "static"
 
 TEMPLATES = [
     {
