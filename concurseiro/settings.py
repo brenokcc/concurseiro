@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "django-insecure-o*%+99u6q0fx_dh7b1++^@=oe!&op2acmvxrw65g6ms^y75tr2"
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False and not os.path.exists('/opt/concurseiro')
+DEBUG = not os.path.exists('/opt/concurseiro')
 
 ALLOWED_HOSTS = ["localhost", "concurseiro-admin.aplicativo.click"]
 
