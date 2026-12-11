@@ -1,0 +1,1 @@
+fastmcp run server.py --reload --transport http --path "/{user}"

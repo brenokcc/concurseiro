@@ -6,7 +6,6 @@ Use a ferramenta `proxima_pergunta` do MCP `Concurseiro` para fazer uma pergunta
 
 Faça a próxima pergunta exibindo as alterativas como botões para facilitar a resposta do usuário, registre a opção selecionada  e informe ao usuário se ela está de acordo com o gabarito.
 PROFESSOR DE EDUCAÇÃO INFANTIL
-
 1. LÍNGUA PORTUGUESA
    1.1. Leitura e interpretação de textos
         - Textos verbais e multissemióticos.
@@ -28,7 +27,6 @@ PROFESSOR DE EDUCAÇÃO INFANTIL
          - Sinonímia e antonímia.
          - Polissemia.
          - Figuras de linguagem.
-
 2. NOÇÕES DE INFORMÁTICA
    2.1. Uso cotidiano de ferramentas digitais.
    2.2. Organização de arquivos e pastas
@@ -51,7 +49,6 @@ PROFESSOR DE EDUCAÇÃO INFANTIL
         - Reconhecimento de códigos maliciosos.
         - Identificação de tentativas de phishing.
         - Permissões de compartilhamento.
-
 3. CONHECIMENTOS GERAIS E DO MUNICÍPIO DE EXTREMOZ/RN
    3.1. História do Município de Extremoz
         - Origem, formação e emancipação política.
@@ -77,7 +74,6 @@ PROFESSOR DE EDUCAÇÃO INFANTIL
    3.15. Inclusão digital
          - Verificação de informações.
          - Uso responsável dos meios digitais.
-
 4. CONHECIMENTOS ESPECÍFICOS DO CARGO
    4.1. Educação pública e direitos educacionais.
    4.2. Legislação educacional
@@ -105,7 +101,6 @@ PROFESSOR DE EDUCAÇÃO INFANTIL
         - Instrumentos de avaliação.
         - Recuperação da aprendizagem.
    4.8. Diversidade e práticas pedagógicas inclusivas.
-
 5. CONTEÚDO PRÓPRIO DO CARGO
    5.1. Diretrizes Curriculares Nacionais para a Educação Infantil.
    5.2. BNCC da Educação Infantil

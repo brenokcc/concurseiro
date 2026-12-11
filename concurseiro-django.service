@@ -1,0 +1,33 @@
+# Install:
+#   sudo ln -sfn concurseiro-django.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+
+[Unit]
+Description=Concurseiro MCP
+
+[Service]
+Type=exec
+User=concurseiro
+Group=concurseiro
+WorkingDirectory=/opt/concurseiro/fastcpc
+Environment="PYTHONUNBUFFERED=1"
+Environment="FASTCPC_ENV=production"
+EnvironmentFile=-/etc/concurseiro/fastcpc.env
+ExecStart=/opt/concurseiro/.venv/bin/uvicorn \
+    main:app \
+    --host 127.0.0.1 \
+    --port 8001 \
+    --workers 2 \
+    --proxy-headers \
+    --forwarded-allow-ips 127.0.0.1
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+KillMode=mixed
+PrivateTmp=true
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

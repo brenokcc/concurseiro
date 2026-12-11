@@ -1,46 +1,26 @@
 [
   {
-    "pergunta": "Assinale a alternativa em que o emprego do sinal indicativo de crase está CORRETO.",
+    "enunciado": "Na linguística e no ensino de Língua Portuguesa, qual é a principal diferença teórica entre tipo textual e gênero textual?",
     "respostas": {
-      "a": "Entreguei o documento à diretora.",
-      "b": "Começou à chover pela manhã.",
-      "c": "Os alunos foram à pé para a escola.",
-      "d": "O funcionário estava disposto à colaborar.",
-      "e": "Estamos dispostos à resolver o problema."
+      "a": "Os tipos textuais são infinitos e variam conforme o suporte digital, enquanto os gêneros textuais são limitados a narração, descrição, dissertação, injunção e exposição.",
+      "b": "Os tipos textuais definem-se por sequências linguísticas e estruturais relativamente fixas (como narrar ou argumentar), enquanto os gêneros textuais são práticas sociocomunicativas históricas e situacionais (como bula de remédio, notícia ou e-mail).",
+      "c": "Os tipos textuais pertencem exclusivamente à linguagem literária, ao passo que os gêneros textuais abrangem apenas textos jornalísticos e publicitários.",
+      "d": "Não há diferença conceitual entre ambos; os termos são sinônimos perfeitos usados para classificar qualquer texto escrito ou falado.",
+      "e": "Os gêneros textuais dependem apenas da extensão do texto, enquanto os tipos textuais dependem exclusivamente da norma culta."
     },
-    "gabarito": "a"
+    "gabarito": "b",
+    "explicacao": "Os tipos textuais (ou tipologias textuais) correspondem a modos de organização linguística e estrutural definidos por traços formais e sequências predominantes (como narrativo, descritivo, dissertativo, injuntivo e expositivo), formando um conjunto restrito. Já os gêneros textuais são formas concretas de comunicação que surgem e se transformam nas interações sociais cotidianas (receita culinária, crônica, artigo de opinião, mensagem instantânea), podendo reunir mais de um tipo textual."
   },
   {
-    "pergunta": "Assinale a alternativa em que NÃO deve ocorrer o emprego do sinal indicativo de crase.",
+    "enunciado": "Em um manual de instruções de um eletrodoméstico que orienta o consumidor com verbos no imperativo ('Desligue o aparelho da tomada', 'Aguarde cinco minutos antes de limpar'), qual tipo textual predomina e qual é o gênero textual em questão?",
     "respostas": {
-      "a": "Fui à biblioteca ontem.",
-      "b": "Refiro-me àquela situação.",
-      "c": "O evento começará às oito horas.",
-      "d": "O servidor começou à trabalhar cedo.",
-      "e": "Chegamos à cidade durante a noite."
+      "a": "Tipo narrativo; gênero crônica.",
+      "b": "Tipo descritivo; gênero editorial.",
+      "c": "Tipo dissertativo-argumentativo; gênero resenha.",
+      "d": "Tipo injuntivo; gênero manual de instruções.",
+      "e": "Tipo expositivo; gênero biografia."
     },
-    "gabarito": "d"
-  },
-  {
-    "pergunta": "Complete corretamente a frase: 'O candidato entregou os documentos ___ secretária e retornou ___ sala de espera.'",
-    "respostas": {
-      "a": "a – a",
-      "b": "à – à",
-      "c": "à – a",
-      "d": "a – à",
-      "e": "há – à"
-    },
-    "gabarito": "b"
-  },
-  {
-    "pergunta": "Assinale a alternativa em que o uso da crase está INCORRETO.",
-    "respostas": {
-      "a": "O relatório foi encaminhado à coordenação.",
-      "b": "A reunião ocorrerá às 14 horas.",
-      "c": "O servidor fez referência à legislação vigente.",
-      "d": "A empresa começou à desenvolver um novo sistema.",
-      "e": "O atendimento será realizado à tarde."
-    },
-    "gabarito": "d"
+    "gabarito": "d",
+    "explicacao": "O texto tem a finalidade de instruir, orientar ou prescrever ações ao leitor, característica central do tipo textual injuntivo (frequentemente marcado por verbos no imperativo ou no infinitivo). O gênero textual em que essa estrutura se materializa é o manual de instruções."
   }
 ]
