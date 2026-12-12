@@ -9,7 +9,6 @@ from fastmcp.server.dependencies import get_http_request
 
 
 instructions = """
-
 """
 mcp = FastMCP("Concurseiro", instructions=instructions)
 service = Service()

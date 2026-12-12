@@ -1,7 +1,7 @@
 {
 	"servers": {
 		"Concurseiro": {
-			"url": "http://localhost:8000/brenokcc",
+			"url": "http://localhost:8001/brenokcc",
 			"type": "http",
 		}
 	},

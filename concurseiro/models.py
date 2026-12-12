@@ -1,7 +1,31 @@
 from django.db import models
 import oracle
 
+class Prova(models.Model):
+    nome = models.CharField(verbose_name='Nome', max_length=50)
+
+    class Meta:
+        verbose_name = "Prova"
+        verbose_name_plural = "Provas"
+
+    def __str__(self):
+        return self.nome
+
+
+class Vinculo(models.Model):
+    user = models.CharField(verbose_name='User', db_index=True)
+    prova = models.ForeignKey(Prova, verbose_name='Prova', on_delete=models.CASCADE, null=True)
+
+    class Meta:
+        verbose_name = "Vínculo"
+        verbose_name_plural = "Vínculos"
+
+    def __str__(self):
+        return f'{self.user} - {self.prova}'
+
+
 class Materia(models.Model):
+    prova = models.ForeignKey(Prova, verbose_name='Prova', on_delete=models.CASCADE, null=True)
     nome = models.CharField(verbose_name='Nome', max_length=50)
 
     class Meta:

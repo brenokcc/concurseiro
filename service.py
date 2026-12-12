@@ -1,7 +1,7 @@
 
 import json
 import random
-from concurseiro.models import Pergunta, Resposta
+from concurseiro.models import Pergunta, Resposta, Vinculo
 
 
 class Service:
@@ -19,8 +19,14 @@ class Service:
         })
     
     def proxima_pergunta(self, user):
-        i = random.randint(0, Pergunta.objects.count() - 1)
-        pergunta = Pergunta.objects.all()[i]
+        prova_ids = Vinculo.objects.filter(user=user).values("prova_id")
+        qs = Pergunta.objects.filter(
+            assunto__materia__prova_id__in=prova_ids
+        ).distinct()
+        if not qs.exists():
+            return json.dumps({"erro": "Nenhuma pergunta vinculada ao usuário."}, ensure_ascii=False)
+        i = random.randint(0, qs.count() - 1)
+        pergunta = qs[i]
         Resposta.objects.create(user=user, pergunta=pergunta)
         return json.dumps(pergunta.serialize(), ensure_ascii=False)
 
@@ -30,4 +36,3 @@ class Service:
             resposta.opcao = opcao
             resposta.correta = opcao == resposta.pergunta.gabarito
             resposta.save()
-    

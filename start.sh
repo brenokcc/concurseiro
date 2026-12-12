@@ -1,1 +1,1 @@
-fastmcp run server.py --reload --transport http --path "/{user}"
+fastmcp run server.py --reload --transport http --path "/{user}" --port 8001

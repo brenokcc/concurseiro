@@ -1,6 +1,18 @@
 from django.contrib import admin
 
-from .models import Assunto, Materia, Pergunta, Resposta
+from .models import Prova, Vinculo, Assunto, Materia, Pergunta, Resposta
+
+
+class VinculoInline(admin.TabularInline):
+    model = Vinculo
+    extra = 0
+
+
+@admin.register(Prova)
+class ProvaAdmin(admin.ModelAdmin):
+    list_display = ("id", "nome")
+    search_fields = ("nome",)
+    inlines = VinculoInline,
 
 
 class AssuntoInline(admin.TabularInline):
